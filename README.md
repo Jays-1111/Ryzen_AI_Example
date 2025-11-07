@@ -28,7 +28,6 @@ git clone https://huggingface.co/amd/Qwen3-4B-awq-quant-onnx-hybrid
 git clone https://huggingface.co/amd/Qwen2.5-7B-Instruct-onnx-ryzenai-npu
 ```
 
-```
 - Navigate to OGA_API folder:
 ```
 cd path\to\RyzenAI-SW\example\llm\oga_api
@@ -55,7 +54,6 @@ xcopy /I "%RYZEN_AI_INSTALLATION_PATH%\LLM\include\*" include
 ```
 .\example.exe -m path\to\Qwen3-4B-awq-quant-onnx-hybrid   -n 2048 -c 1
 ```
-
 - Sample output:
 ```
 Initializing ORT GenAI...
